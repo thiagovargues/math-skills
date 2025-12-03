@@ -23,3 +23,5 @@ Example `data.txt`:
 114
 145
 110
+
+During the audit, the tester script (./bin/math-skills or ./run.sh math-skills) will generate data.txt. Then run my program with: go run . data.txt or ./math-skills data.txt.
